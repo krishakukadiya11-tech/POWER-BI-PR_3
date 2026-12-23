@@ -1,6 +1,6 @@
 ::: {align="center"}
 `<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=14238C&text=HDFC%20Bank&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Banking%20Analytics%20Dashboard%20%E2%80%A2%20Power%20BI%20Project&descSize=20&descAlignY=58&animation=fadeIn" alt="HDFC Bank Banking Analytics Dashboard banner" width="100%">`{=html}
-https://drive.google.com/file/d/1JBuxDZ-WIOtKw4VYN6iBtpLc2xHIcm7G/view?usp=drive_link
+
 ### 🔷 Deposits vs Targets · Loan Portfolio · Branch Performance
 
 **Banking Analytics · KPI Tracking · Data Visualization · Drill-Down ·
@@ -23,7 +23,7 @@ Pages](https://img.shields.io/badge/Report_Pages-3-14238C?style=for-the-badge)
 > 💬 *A unified view of deposits, loans, and branch performance helps
 > turn banking data into meaningful business insights.*
 :::
-
+https://drive.google.com/file/d/1JBuxDZ-WIOtKw4VYN6iBtpLc2xHIcm7G/view?usp=drive_link
 ------------------------------------------------------------------------
 
 ::: {align="center"}
